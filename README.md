@@ -4,7 +4,7 @@ A responsive Spotify Clone built using HTML, CSS, and JavaScript. This project r
 
 🚀 Live Demo
 
-🔗 Live Website: https://prathmesh235.github.io/Spotify_Clone/
+🔗 Live Website: https://spotify-clonehdvkavfgwyo3yoqdvhqk.netlify.app/
 
 📸 Preview
 Example:
